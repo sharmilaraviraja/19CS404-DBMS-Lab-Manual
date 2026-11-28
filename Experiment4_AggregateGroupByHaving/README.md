@@ -35,204 +35,150 @@ FROM table_name
 GROUP BY column_name
 HAVING condition;
 ```
-
 **Question 1**
 --
+<img width="1187" height="565" alt="image" src="https://github.com/user-attachments/assets/849d52ca-eb62-403b-94ba-258412753517" />
 
-<img width="911" height="487" alt="Screenshot 2026-11-28 091618" src="https://github.com/user-attachments/assets/4ca82558-f670-4301-8304-b924643f510e" />
--- Paste Question 1 here
-
-```sql
-SELECT Address ,COUNT(PatientID) AS TotalPatients
-FROM Patients
-GROUP BY Address;
-
--- Paste your SQL code below for Question 1
-```
+SELECT name, city
+FROM customer
+WHERE city IN (
+  SELECT city
+  FROM customer
+  WHERE id IN (3, 7)
+);
 
 **Output:**
-<img width="817" height="523" alt="Screenshot 2026-11-28 091741" src="https://github.com/user-attachments/assets/65089e00-95f1-416a-8d8c-11e8613ff7ff" />
 
-![Output1](output.png)
-
+<img width="918" height="546" alt="image" src="https://github.com/user-attachments/assets/8db37e30-99a5-4682-860e-dbc764440122" />
 **Question 2**
----
--- Paste Question 2 here
-<img width="712" height="487" alt="Screenshot 2026-11-28 092136" src="https://github.com/user-attachments/assets/38e357a0-0c00-44e4-8de3-38b65a440051" />
+<img width="1223" height="712" alt="image" src="https://github.com/user-attachments/assets/5501eee4-3109-4733-97bf-cc5eb66c8c20" />
 
-
-```sql
-SELECT
-strftime('%Y-%m',Date) AS Month,
-COUNT(RecordID)AS TotalRecords
-FROM 
-MedicalRecords
-GROUP BY
-Month
-ORDER BY
-Month ;
-
-
--- Paste your SQL code below for Question 2
-```
+SELECT student_name, grade
+FROM GRADES g
+WHERE grade = (
+  SELECT MIN(grade)
+  FROM GRADES
+  WHERE subject = g.subject
+);
 
 **Output:**
-<img width="712" height="487" alt="Screenshot 2026-11-28 092136" src="https://github.com/user-attachments/assets/1e29316b-8ad6-4458-bf9b-3d592ab93301" />
-
-![Output2](output.png)
-
+<img width="1177" height="531" alt="image" src="https://github.com/user-attachments/assets/b8a5cfc4-85cf-4f58-835c-f5210d1a3c10" />
 **Question 3**
 ---
+<img width="1205" height="593" alt="image" src="https://github.com/user-attachments/assets/dd092769-2758-4059-9cbe-ae20f71b7353" />
 
-
--- Paste Question 3 here
-<img width="905" height="433" alt="Screenshot 2026-11-28 092450" src="https://github.com/user-attachments/assets/cbf04fc3-fd3b-4669-abb0-637432dd7be9" />
-
-```sql
-SELECT Gender,COUNT(*) AS TotalPatients
-FROM Patients
-GROUP BY Gender
-ORDER BY Gender;
-
--- Paste your SQL code below for Question 3
-```
+SELECT name
+FROM customer
+WHERE phone IN (
+  SELECT phone
+  FROM customer
+  GROUP BY phone
+  HAVING COUNT(*) = 1
+);
 
 **Output:**
-<img width="781" height="468" alt="Screenshot 2026-11-28 092549" src="https://github.com/user-attachments/assets/c0f931cb-21ea-4234-9c84-159caa560681" />
+<img width="814" height="541" alt="image" src="https://github.com/user-attachments/assets/87b8c775-96a7-4df6-8f45-db2122cacf1a" />
 
-![Output3](output.png)
 
 **Question 4**
 ---
--- Paste Question 4 here
-<img width="720" height="517" alt="Screenshot 2026-11-28 092612" src="https://github.com/user-attachments/assets/80b1341f-6e02-4cb3-8fa4-f444d8113b86" />
+<img width="1178" height="772" alt="image" src="https://github.com/user-attachments/assets/6423d8b4-7f07-438e-ac13-65d679adebf4" />
 
-```sql
-SELECT MAX(purch_amt) AS MAXIMUM
-FROM orders;
-
--- Paste your SQL code below for Question 4
-```
+SELECT *
+FROM customer
+WHERE customer_id = (
+  SELECT salesman_id - 2001
+  FROM salesman
+  WHERE name = 'Mc Lyon'
+);
 
 **Output:**
-<img width="700" height="530" alt="Screenshot 2026-11-28 092714" src="https://github.com/user-attachments/assets/475fc941-2413-40a6-b9d9-0c5b5d3acfe4" />
-
-
+<img width="1250" height="412" alt="image" src="https://github.com/user-attachments/assets/389c3a3a-c08e-4b15-87e5-72a27aaf252b" />
 **Question 5**
 ---
--- Paste Question 5 here
-<img width="700" height="530" alt="Screenshot 2026-11-28 092714" src="https://github.com/user-attachments/assets/87761141-c0d7-4f1d-b2f0-53667f812fb2" />
+<img width="936" height="554" alt="image" src="https://github.com/user-attachments/assets/6ef219b6-c1ac-43d0-b9d7-fa3a4c7f5c57" />
 
-
-```sql
-SELECT name AS fruit_name,inventory AS lowest_quantity
-FROM fruits
-WHERE inventory =(SELECT MIN(inventory) FROM fruits);<img width="743" height="383" alt="Screenshot 2026-11-28 092747" src="https://github.com/user-attachments/assets/be37e9db-5464-435a-abdd-7fbf64733787" />
-
-
-
--- Paste your SQL code below for Question 5
-```
+SELECT medication_id, medication_name, dosage
+FROM Medications
+WHERE dosage = (
+  SELECT MIN(dosage)
+  FROM Medications
+);
 
 **Output:**
-
-![Output5](output.png)
-<img width="743" height="383" alt="Screenshot 2026-11-28 092747" src="https://github.com/user-attachments/assets/097aeae0-e602-45d5-925b-683887e1c515" />
+<img width="1016" height="497" alt="image" src="https://github.com/user-attachments/assets/efdc2112-a6c0-4eca-b106-e3e8b01fe36a" />
 
 **Question 6**
 ---
--- Paste Question 6 here
-<img width="697" height="548" alt="Screenshot 2026-11-28 092934" src="https://github.com/user-attachments/assets/2dc06caf-c4ea-4463-9a54-a8b226ba5974" />
+<img width="1198" height="681" alt="image" src="https://github.com/user-attachments/assets/37a209b0-4947-4a15-ad2a-cefff798e29d" />
 
-```sql
-SELECT MIN(purch_amt)AS MINIMUM
-FROM orders;
+SELECT *
+FROM Employee
+WHERE age < (
+  SELECT AVG(age)
+  FROM Employee
+  WHERE income > 250000
+);
 
--- Paste your SQL code below for Question 6
-```
 
-**Output:**
-<img width="697" height="548" alt="Screenshot 2026-11-28 092934" src="https://github.com/user-attachments/assets/e2a4780f-9961-42e1-b75b-a6c156156a90" />
+**Output:**<img width="1245" height="624" alt="image" src="https://github.com/user-attachments/assets/c96c28b2-b829-4340-a56d-cc6d8f106a59" />
 
-![Output6](output.png)
+
 
 **Question 7**
 ---
--- Paste Question 7 here
-<img width="760" height="485" alt="Screenshot 2026-11-28 092835" src="https://github.com/user-attachments/assets/b4dc7508-e104-48ce-9124-aa9e9b138643" />
+<img width="1162" height="637" alt="image" src="https://github.com/user-attachments/assets/b4986105-e4ce-46c9-9c17-0d269ee97490" />
 
-```sql
-SELECT COUNT(customer_id) AS COUNT FROM Customer;
-
--- Paste your SQL code below for Question 7
-```
-
+SELECT *
+FROM Employee
+WHERE age < (
+  SELECT AVG(age)
+  FROM Employee
+  WHERE income > 1000000
+);
 **Output:**
-<img width="425" height="353" alt="Screenshot 2026-11-28 092915" src="https://github.com/user-attachments/assets/03a42c6f-d3e2-4af9-9a68-076a52f8e67f" />
+<img width="1280" height="508" alt="image" src="https://github.com/user-attachments/assets/c385b22e-3f27-4bf7-9128-e644ad181def" />
 
-![Output7](output.png)
 
 **Question 8**
 ---
--- Paste Question 8 here
-<img width="688" height="528" alt="Screenshot 2026-11-28 093217" src="https://github.com/user-attachments/assets/209e3b03-09a9-4650-a425-f755d74685c3" />
+<img width="1011" height="777" alt="image" src="https://github.com/user-attachments/assets/5c0236ad-eda9-489f-818c-7dfa75363eeb" />
 
-```sql
-SELECT occupation,MIN(workhour)
-FROM employee1
-GROUP BY occupation
-HAVING MIN(workhour)>8;SELECT occupation,MIN(workhour)
-FROM employee1
-GROUP BY occupation
-HAVING MIN(workhour)>8;
-
-
--- Paste your SQL code below for Question 8
-```
-
+SELECT *
+FROM CUSTOMERS
+WHERE SALARY > 1500;
 **Output:**
-<img width="728" height="481" alt="Screenshot 2026-11-28 093102" src="https://github.com/user-attachments/assets/89c60bd6-399f-41cd-a2fd-b8a8765ce9a4" />
 
-
-![Output8](output.png)
+<img width="1263" height="681" alt="image" src="https://github.com/user-attachments/assets/07a0a620-51c7-4dc1-8b5e-760b9db6f560" />
 
 **Question 9**
----
--- Paste Question 9 here
-<img width="817" height="502" alt="Screenshot 2026-11-28 093012" src="https://github.com/user-attachments/assets/b6921de1-dc43-43a1-a095-e5bda414abfe" />
+<img width="1104" height="476" alt="image" src="https://github.com/user-attachments/assets/fe917261-edb9-48de-96e6-f2fe0ec139d3" />
 
-```sql
-SELECT age,SUM(income)
-FROM employee
-GROUP BY age
-HAVING SUM(income)>1000000;
--- Paste your SQL code below for Question 9
-```
+SELECT *
+FROM Departments
+WHERE LENGTH(department_name) > (
+  SELECT AVG(LENGTH(department_name))
+  FROM Departments
+);
 
 **Output:**
-<img width="728" height="481" alt="Screenshot 2026-11-28 093102" src="https://github.com/user-attachments/assets/89c60bd6-399f-41cd-a2fd-b8a8765ce9a4" />
 
-![Output9](output.png)
-
+<img width="679" height="475" alt="image" src="https://github.com/user-attachments/assets/4c7257d4-089f-4231-8193-b250fc3037b4" />
 **Question 10**
 ---
--- Paste Question 10 here
+<img width="1059" height="724" alt="image" src="https://github.com/user-attachments/assets/de1bf945-84b9-4070-8d02-55329429060c" />
 
-<img width="865" height="493" alt="Screenshot 2026-11-28 093256" src="https://github.com/user-attachments/assets/d9b7bc55-4afb-4efc-b562-064bb9e0c306" />
-
-```sql
-SELECT occupation,AVG(workhour)
-FROM employee1
-GROUP BY occupation
-HAVING AVG(workhour)BETWEEN 10 AND 12;
-
--- Paste your SQL code below for Question 10
-```
-
+SELECT *
+FROM CUSTOMERS
+WHERE SALARY < 2500;
 **Output:**
-<img width="826" height="486" alt="Screenshot 2026-11-28 093321" src="https://github.com/user-attachments/assets/d9002759-dd7e-4c11-9b36-c610ddd45882" />
-![Output10](output.png)
+<img width="1274" height="553" alt="image" src="https://github.com/user-attachments/assets/a8ef9a91-1b47-466f-9a80-a0221bb5cded" />
+
 
 
 ## RESULT
 Thus, the SQL queries to implement aggregate functions, GROUP BY, and HAVING clause have been executed successfully.
+
+
+
+
