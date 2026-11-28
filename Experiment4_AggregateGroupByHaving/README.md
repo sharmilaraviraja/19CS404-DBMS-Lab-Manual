@@ -59,10 +59,7 @@ GROUP BY Address;
 ---
 -- Paste Question 2 here
 <img width="712" height="487" alt="Screenshot 2026-11-28 092136" src="https://github.com/user-attachments/assets/38e357a0-0c00-44e4-8de3-38b65a440051" />
-<img width="712" height="487" alt="Screenshot 2026-11-28 092136" src="https://github.com/user-attachments/assets/d0c58ac0-bb41-4325-8e6a-4dcffc699eda" />
-<img width="712" height="487" alt="Screenshot 2026-11-28 092136" src="https://github.com/user-attachments/assets/47887ca7-eac0-43af-8e3e-fb606e87b60b" />
-<img width="712" height="487" alt="Screenshot 2026-11-28 092136" src="https://github.com/user-attachments/assets/6837892b-553c-4a04-8222-36c0993a363a" />
-<img width="928" height="597" alt="Screenshot 2026-11-28 091858" src="https://github.com/user-attachments/assets/14c15b53-b279-4a9c-9812-5f0a44bf772f" />
+
 
 ```sql
 SELECT
@@ -119,10 +116,7 @@ FROM orders;
 
 **Output:**
 <img width="700" height="530" alt="Screenshot 2026-11-28 092714" src="https://github.com/user-attachments/assets/475fc941-2413-40a6-b9d9-0c5b5d3acfe4" />
-<img width="700" height="530" alt="Screenshot 2026-11-28 092714" src="https://github.com/user-attachments/assets/7a6a53d1-8070-4b9a-aa65-1ba776aa9441" />
-<img width="710" height="402" alt="Screenshot 2026-11-28 092701" src="https://github.com/user-attachments/assets/cf1bf796-cce4-495f-b958-8ad4287c4594" />
 
-![Output4](output.png)
 
 **Question 5**
 ---
@@ -182,7 +176,6 @@ SELECT COUNT(customer_id) AS COUNT FROM Customer;
 ---
 -- Paste Question 8 here
 <img width="688" height="528" alt="Screenshot 2026-11-28 093217" src="https://github.com/user-attachments/assets/209e3b03-09a9-4650-a425-f755d74685c3" />
-<img width="827" height="576" alt="Screenshot 2026-11-28 093126" src="https://github.com/user-attachments/assets/0297f0d1-c286-44ae-be90-7112a45a6fb5" />
 
 ```sql
 SELECT occupation,MIN(workhour)
