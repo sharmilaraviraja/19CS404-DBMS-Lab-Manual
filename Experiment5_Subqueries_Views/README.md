@@ -37,7 +37,6 @@ DROP VIEW view_name;
 ```
 
 **Question 1**
---
 -- <img width="1260" height="532" alt="image" src="https://github.com/user-attachments/assets/82770a92-9437-457b-8f2a-35836cb8fb6a" />
 
 
@@ -217,6 +216,8 @@ FROM salesman s
 JOIN customer c ON s.salesman_id = c.salesman_id
 GROUP BY s.salesman_id, s.name
 HAVING COUNT(c.customer_id) > 1;
+
+
 ```
 
 **Output:**
