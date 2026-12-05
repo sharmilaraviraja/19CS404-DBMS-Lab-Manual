@@ -219,5 +219,6 @@ VALUES (2, 'John', 'Manager', 2000);
 
 ## OUTPUT
 <img width="703" height="252" alt="image" src="https://github.com/user-attachments/assets/2b6c620c-2732-45f7-a8df-3cc9ef57ce44" />
+
 ## RESULT
 Thus, the PL/SQL trigger programs were written and executed successfully.
