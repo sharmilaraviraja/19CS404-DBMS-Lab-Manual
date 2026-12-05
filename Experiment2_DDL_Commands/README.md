@@ -239,6 +239,30 @@ Error: FOREIGN KEY constraint failed
 **Output:**
 <img width="1256" height="286" alt="image" src="https://github.com/user-attachments/assets/d3278d72-abd6-4a34-8341-bc2d8f2bb06b" />
 
+
+**Question 8**
+Insert all books from Out_of_print_books into Books
+
+Table attributes are ISBN, Title, Author, Publisher, YearPublished
+
+For example:
+
+Test	Result
+select * from Books;
+ISBN            Title           Author              Publisher      YearPublished
+--------------  --------------  ------------------  -------------  -------------
+978-1234567890  The Lost World  Arthur Conan Doyle  Vintage Books  1912
+978-0987654321  Gone with the   Margaret Mitchell   Macmillan      1936
+978-1122334455  Moby Dick       Herman Melville     Harper & Brot  1851
+-- Paste your SQL code below for Question 8
+
+
+**Output:**
+<img width="1263" height="340" alt="image" src="https://github.com/user-attachments/assets/0e4d51d9-66db-4a0b-baee-8bc00fcd5ffd" />
+
+<img width="1256" height="286" alt="image" src="https://github.com/user-attachments/assets/d3278d72-abd6-4a34-8341-bc2d8f2bb06b" />
+
+
 **Question 9**
 Insert the following students into the Student_details table:
 RollNo      Name        Gender      Subject     MARKS
