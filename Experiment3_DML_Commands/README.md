@@ -47,7 +47,6 @@ SELECT column1, column2 FROM table_name WHERE condition;
 ```
 **Question 1**
 --
--- Paste Question 1 here
 Write a SQL statement to Update the product_name to 'Premium Bread' whose product ID is 5 in the products table.
 
 Products table
@@ -73,7 +72,7 @@ WHERE product_id = 5;
 
 **Question 2**
 ---
--- Paste Question 2 here
+
 Write a SQL statement to Update the grade of all customers in Chennai city as  5. 
 
 Customer table (customer_id,cust_name,city,grade,salesman_id)
@@ -94,7 +93,7 @@ WHERE city = 'Chennai';
 
 **Question 3**
 ---
--- Paste Question 3 here
+
 Write a SQL statement to Update the grade of all customers in Chennai city as  5. 
 
 Customer table (customer_id,cust_name,city,grade,salesman_id)
@@ -111,11 +110,11 @@ WHERE city = 'Chennai';
 **Output:**
 <img width="1207" height="633" alt="image" src="https://github.com/user-attachments/assets/b023a67f-8562-421c-aa5a-58ab9b0990b8" />
 
-![Output3](output.png)
+
 
 **Question 4**
 ---
--- Paste Question 4 here
+
 Write a SQL query to Delete customers with 'GRADE' 2 and 'CUST_NAME' starting with 'M', and whose 'PAYMENT_AMT' is less than 3000
 
 Sample table: Customer
@@ -136,12 +135,12 @@ AND PAYMENT_AMT < 3000;
 ```
 **Output:**
 
-![Output4](output.png)
+ 
 <img width="1230" height="463" alt="image" src="https://github.com/user-attachments/assets/9f972f38-ffdc-4d52-a10b-0cf333649f2e" />
 
 **Question 5**
 ---
--- Paste Question 5 here
+ 
 Write a SQL query to Delete All Doctors whose ID ranges from 2 to 4.
 
 Sample table: Doctors
@@ -166,11 +165,10 @@ DELETE FROM doctors WHERE doctor_id BETWEEN 2 AND 4;
 **Output:**
 <img width="1222" height="906" alt="image" src="https://github.com/user-attachments/assets/1cfe65cc-e387-4272-af66-29318f442372" />
 
-![Output5](output.png)
-
+ 
 **Question 6**
 ---
--- Paste Question 6 here
+ 
 Write a SQL query to Delete customers from 'customer' table where 'WORKING_AREA' is 'New York'.
 
 Sample table: Customer
@@ -189,11 +187,11 @@ WHERE WORKING_AREA ='New York';
 **Output:**
 <img width="1221" height="860" alt="image" src="https://github.com/user-attachments/assets/5f87085d-9200-431b-9887-f3bca716a6d8" />
 
-![Output6](output.png)
+ 
 
 **Question 7**
 ---
--- Paste Question 7 here
+ 
 Write a SQL query to categorize value1 in the Calculations table as 'High' if it is greater than 50, otherwise 'Low'.
 
 cid         name        type        notnull     dflt_value  pk
@@ -220,23 +218,32 @@ FROM calculations;
 **Output:**
 <img width="945" height="358" alt="image" src="https://github.com/user-attachments/assets/c81413b9-0f32-43d1-bc63-e7bb80448099" />
 
-![Output7](output.png)
-
+ 
 **Question 8**
 ---
--- Paste Question 8 here
+Write a SQL query to retrieve the details of all customers whose ID belongs to any of the values 3007, 3008 or 3009. Return customer_id, cust_name, city, grade, and salesman_id.
 
+Sample table: customer
+
+ customer_id |   cust_name    |    city    | grade | salesman_id 
+-------------+----------------+------------+-------+-------------
+        3002 | Nick Rimando   | New York   |   100 |        5001
+        3007 | Brad Davis     | New York   |   200 |        5001
+        3005 | Graham Zusi    | California |   200 |        5002
+        
 ```sql
--- Paste your SQL code below for Question 8
+SELECT customer_id,cust_name,city,grade,salesman_id
+FROM customer
+WHERE customer_id IN (3007,3008,3009);
 ```
 
 **Output:**
 
-![Output8](output.png)
+<img width="1218" height="483" alt="image" src="https://github.com/user-attachments/assets/1849928e-286a-4a5e-b5ed-b98c1436ef3c" />
 
 **Question 9**
 ---
--- Paste Question 9 here
+ 
 Write a SQL query to retrieve the details of all customers whose ID belongs to any of the values 3007, 3008 or 3009. Return customer_id, cust_name, city, grade, and salesman_id.
 
 Sample table: customer
@@ -256,12 +263,10 @@ WHERE customer_id IN (3007,3008,3009);
 **Output:**
 <img width="1218" height="483" alt="image" src="https://github.com/user-attachments/assets/1849928e-286a-4a5e-b5ed-b98c1436ef3c" />
 
-![Output9](output.png)
-
+ 
 **Question 10**
 ---
--- Paste Question 10 here
----
+ 
 Write a SQL query to find employees who were hired after January 1, 2020.
 
 emp table
@@ -287,7 +292,6 @@ WHERE hiredate > '2020-01-01';
 **Output:**
 
 <img width="1227" height="430" alt="image" src="https://github.com/user-attachments/assets/46b02a1f-655f-4265-ab39-024d43c4d9ac" />
-![Output10](output.png)
-
+ 
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
