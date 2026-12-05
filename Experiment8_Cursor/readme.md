@@ -284,7 +284,7 @@ END;
 The program should update employee salaries and display a message, or it should display an error message if no data is found.
 
 ![image](https://github.com/user-attachments/assets/a3e41b43-317a-4ff1-ae8b-85f80a7ff8ad)
-
+ 
 
 ---
 
